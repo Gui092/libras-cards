@@ -1,3 +1,11 @@
+:root {
+  --cor-fundo: #0f0f0f;
+  --cor-texto: #fe7606;
+  --cor-destaque: #fe7606;
+  --cor-borda: #0090a3;
+  --espaco: 1rem;
+  --raio: 0.5rem;
+}
 .grade {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
@@ -21,7 +29,7 @@
   background-color: aqua;
 }
 
-.card:hover:focus-visible {
+.card:focus-visible {
   outline: 3px solid var(--cor-destaque);
   outline-offset: 2px;
 }
@@ -38,6 +46,7 @@
   border-radius: var(--raio);
   background: white;
   cursor: pointer;
+  margin-bottom: 1rem;
 }
 
 .botao:hover:not(:disabled) {
