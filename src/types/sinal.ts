@@ -42,6 +42,6 @@ export type Caractere = (typeof CARACTERES)[number]
 export type Sinal = {
   id: Caractere
   descricao: string
-  imagem: string
+  imagem?: string
   creditos?: string
 }

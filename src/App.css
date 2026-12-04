@@ -3,6 +3,7 @@
   --cor-texto: #fe7606;
   --cor-destaque: #fe7606;
   --cor-borda: #0090a3;
+  --cor-letra: #0f0f0f;
   --espaco: 1rem;
   --raio: 0.5rem;
 }
@@ -23,6 +24,14 @@
   border-radius: var(--raio);
   background: white;
   cursor: pointer;
+  aspect-ratio: 1;
+  justify-content: center;
+}
+
+.card-letra {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--cor-letra);
 }
 
 .card:hover {

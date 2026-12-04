@@ -7,9 +7,16 @@ type SinalCardProps = {
 
 export function SinalCard({ sinal, aoClicar }: SinalCardProps) {
   return (
-    <button type="button" onClick={() => aoClicar(sinal.id)} className="card">
-      <img src={sinal.imagem} alt={sinal.descricao} width={120} height={120} />
-      <span>{sinal.id}</span>
+    <button
+      type="button"
+      onClick={() => aoClicar(sinal.id)}
+      className="card"
+      aria-label={sinal.descricao}
+    >
+      {sinal.imagem ? (
+        <img src={sinal.imagem} alt="" width={120} height={120} />
+      ) : null}
+      <span className="card-letra">{sinal.id}</span>
     </button>
   )
 }
