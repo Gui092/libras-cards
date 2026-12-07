@@ -4,6 +4,8 @@ Aplicação web para ajudar na aprendizagem da Língua Brasileira de Sinais (Lib
 
 É um projeto de estudos. Os sinais devem ser conferidos em fontes oficiais.
 
+![Tela do Libras Cards com a palavra LIBRAS formada](docs/captura.png)
+
 ## Funcionalidades
 
 - Grade com 36 cards (letras de A a Z e números de 0 a 9).
