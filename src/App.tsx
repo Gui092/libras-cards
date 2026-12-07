@@ -4,17 +4,7 @@ import { sinais } from './data/sinais'
 import type { Tecla } from './types/tecla'
 import { useState } from 'react'
 import { PalavraMontada } from './components/PalavraMontada'
-
-const LIMITE_FRASE = 50
-
-function podeAdicionar(atual: Tecla[], tecla: Tecla): boolean {
-  if (atual.length >= LIMITE_FRASE) return false
-  if (tecla === ' ') {
-    if (atual.length === 0) return false
-    if (atual[atual.length - 1] === ' ') return false
-  }
-  return true
-}
+import { podeAdicionar } from './utils/frase'
 
 function App() {
   const [palavra, setPalavra] = useState<Tecla[]>([])
