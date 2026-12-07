@@ -4,6 +4,9 @@ Aplicação web para ajudar na aprendizagem da Língua Brasileira de Sinais (Lib
 
 É um projeto de estudos. Os sinais devem ser conferidos em fontes oficiais.
 
+> **Status:** esta versão ainda não inclui as imagens dos sinais.
+> Os cards mostram apenas o caractere. As imagens serão adicionadas depois.
+
 ![Tela do Libras Cards com a palavra LIBRAS formada](docs/captura.png)
 
 ## Funcionalidades
