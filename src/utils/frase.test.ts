@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { LIMITE_FRASE, podeAdicionar } from './frase'
 
-describe('podeAdicionarLetra', () => {
+describe('podeAdicionar', () => {
   it('aceita uma letra numa lista vazia', () => {
     expect(podeAdicionar([], 'A')).toBe(true)
   })
