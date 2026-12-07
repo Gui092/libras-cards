@@ -1,15 +1,19 @@
-import type { Caractere } from '../types/sinal'
+import type { Tecla } from '../types/tecla'
 
 type PalavraMontadaProps = {
-  palavra: Caractere[]
+  palavra: Tecla[]
   aoApagarUltimo: () => void
   aoLimpar: () => void
+  aoAdicionarEspaco: () => void
+  espacoBloqueado: boolean
 }
 
 export function PalavraMontada({
   palavra,
   aoApagarUltimo,
   aoLimpar,
+  aoAdicionarEspaco,
+  espacoBloqueado,
 }: PalavraMontadaProps) {
   const vazio = palavra.length === 0
 
@@ -33,6 +37,14 @@ export function PalavraMontada({
         className="botao"
       >
         Limpar tudo
+      </button>
+      <button
+        type="button"
+        onClick={aoAdicionarEspaco}
+        disabled={espacoBloqueado}
+        className="botao"
+      >
+        Espaço
       </button>
     </section>
   )
