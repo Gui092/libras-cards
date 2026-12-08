@@ -19,7 +19,7 @@ export function PalavraMontada({
 
   return (
     <section aria-label="Palavra formada">
-      <p aria-live="polite" className="palavra">
+      <p role="status" aria-live="polite" className="palavra">
         {palavra.join('')}
       </p>
       <button
