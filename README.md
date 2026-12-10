@@ -15,10 +15,11 @@ Aplicação web para ajudar na aprendizagem da Língua Brasileira de Sinais (Lib
 - Formar a palavra clicando em cada card.
 - Apagar o último caractere.
 - Apagar tudo.
+- Limite de 50 caracteres por frase.
 
 ## Tecnologias
 
-React, TypeScript, Vite
+React, TypeScript, Vite, Vitest e Testing Library.
 
 ## Como rodar
 
@@ -30,11 +31,23 @@ Pré-requisito: [Node.js] instalado.
 4. Inicie o projeto: `npm run dev`
 5. Abra no navegador: `http://localhost:5173`
 
+## Testes
+
+Para rodar os testes uma vez: `npm run test:run`
+
+Os testes cobrem a regra da frase (função pura) e o comportamento da tela:
+formar frases, apagar, limpar e o botão de espaço.
+
 ## Decisões de projeto
 
-- Estado guardado no componente `App`.
-- Limite de 30 caracteres: evita que a página trave ou quebre o layout.
-- `id` restrito a `Caractere`: o TypeScript recusa qualquer id fora dos 36 caracteres.
+- Estado guardado no componente `App`, que repassa dados e funções por props.
+- A regra de quando uma tecla pode ser adicionada fica numa função pura (`podeAdicionar`), testada em separado. Os cards e o botão de espaço usam a mesma regra.
+- Limite de 50 caracteres: evita que a página trave ou quebre o layout.
+- O espaço não pode ser o primeiro caractere nem aparecer duas vezes seguidas.
+- O botão de espaço fica desabilitado quando a regra o recusaria, para mostrar o estado ao usuário.
+- `id` restrito ao tipo `Caractere`: o TypeScript recusa qualquer valor fora dos 36 caracteres.
+- Acessibilidade: cards e botões são `<button>` (funcionam com teclado), têm nome acessível e foco visível. A frase é uma região `status`, anunciada por leitores de tela.
+- Nenhum uso de `dangerouslySetInnerHTML`, e o estado nunca é alterado diretamente.
 
 ## Imagens
 
